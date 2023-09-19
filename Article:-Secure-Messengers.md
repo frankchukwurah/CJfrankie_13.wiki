@@ -17,3 +17,5 @@ _For greater benefits, end-to-end encryption technology plays a pivotal role in 
 As data travels over servers or the internet, they are exposed to many factors that make it vulnerable to interception by unauthorized access, such as hackers. With end-to-end encryption technology, the data transmitted can be intercepted but, remains unreadable as long as the sender or recipient does not hold the encryption key. This would potentially reduce the level and data breaches whilst ensuring that individual and organization communications are kept safe.
 
 3. **Trust and User Control:** With end-to-end encryption, individuals and organizations are empowered to communicate free because they know their messages, files, and other sensitive information are kept safe from unauthorized access. Equally, the technology helps to protect individuals and organizations against government outreach and surveillance.
+
+As great as end-to-end encryption is, 
