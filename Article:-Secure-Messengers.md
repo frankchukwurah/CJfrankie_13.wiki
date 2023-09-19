@@ -10,7 +10,7 @@ In view of the secure messengers, end-to-end encryption exists to be a security 
 
 <h2>Reasons why E2EE is necessary?</h2>
 
-_For greater benefits, end-to-end encryption technology plays a pivotal role in situations where data security is necessary. Including but not limited to finance, communication, and healthcare industries. It allows organizations to seamlessly comply with data privacy, security regulations as well as laws._
+_For greater benefits, end-to-end encryption technology plays a pivotal role in situations where data security is necessary, including but not limited to finance, communication, and healthcare industries. It allows organizations to seamlessly comply with data privacy, security regulations as well as laws._
 1. **Data Privacy:** With end-to-end encryption, it is said that only the intended recipient of a message or data can access and decrypt it. Meaning that even the messaging service provider, like Facebook and WhatsApp, cannot read the content.  This immersive level of data privacy is important for users and organizations that don't want sensitive information to be disclosed, it could be financial transactions, business communications, or private chat sensitive from unauthorized access.
 
 2. **Data Security:** This strong level of technology allows for the securing of data from potential breaches even while it's still in transit or at rest.
