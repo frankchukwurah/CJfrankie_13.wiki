@@ -21,8 +21,8 @@ As data travels over servers or the internet, they are exposed to many factors t
 <h2>Some Popular Secure Messengers</h2>
 
 * <h3>An overview of signal app</h3>
+![signal app](https://images.app.goo.gl/zea9KWTZvykkbXRK9)
 <p>Coming in hot as number one is the Signal private messenger; it is a secure messaging app with data privacy at its peak. The Signal private messenger app is free and easy to use, users do not need any prior experience. The Signal app has an end-to-end encryption technology that ensures your communication is completely private. Anyone looking to send private messages securely should consider using the Signal private messenger app because it  will exponentially reduce both your cybersecurity vulnerabilities and your data footprint.</p>
-![signal] (https://images.app.goo.gl/zea9KWTZvykkbXRK9)
 
 * <h3>An overview of Bison Relay app</h3>
 <p>The Bison Relay app made its debut in 2022. Bison Relay is not dependent on users having accounts - Insanely unbelievable! Here, every message that is sent and received is individually paid for over the Decred Lightning Network. The sole purpose of this app is to completely eliminate the need for accounts whilst minimizing metadata. On the other hand, Bison Relay put a stop to the way censorship is typically implemented. Message content. </p>
