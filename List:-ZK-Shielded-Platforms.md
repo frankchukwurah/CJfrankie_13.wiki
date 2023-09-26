@@ -15,4 +15,14 @@ To use Firn, deposit ETH into the protocol. Once you have a Firn balance, you ca
 <td>3. DUSK Network</td>
 <td> Dusk is a Layer 1 blockchain protocol capable of powering privacy-preserving smart contracts that satisfy business compliance criteria.</td>
 <td></td>
-<td>Asset Swap: Yes</td></tr
+<td>Asset Swap: Yes</td></tr>
+<tr>
+<td>4. StarEX</td>
+<td>A Layer-2 scalability engine, live on Ethereum Mainnet. </td>
+<td>Transactions are batched off-chain and sent to StarEX services. StarEX validates transactions and relevant balances are updated;it generates STARK proofs based on the validity of the transaction. An on-chain verifier smart contracts receive and verify the STARK proof.</td>
+<td>Aseet Swap: No</td></tr>
+<tr>
+<td>5. Manta Networkv</td>
+<td>On-Chain Privacy for Web 3, DeFi and more.  Manta Atlantic, the fastest ZK L1 chain, brings programmable privacy to web3 through compliant on-chain privacy and identity.</td>
+<td> $MANTA has a fixed supply of 1,000,000,000 with no inflation schedule. The $MANTA tokens will be burned automatically as soon as they are redeemed.</td>ZK*
+<td>Asset Swap: Yes</td></tr>
