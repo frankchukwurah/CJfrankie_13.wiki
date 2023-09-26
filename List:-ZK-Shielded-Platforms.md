@@ -8,6 +8,11 @@ To use Firn, deposit ETH into the protocol. Once you have a Firn balance, you ca
 <td>Asset Swap: Yes</td></tr>
 <tr>
 <td>2.RAILGUN</td>
-<td>Zailgun exists to be a Private transfers and DeFi infrastructure owing its existence to Ethereum, Polygon, Binance Smart Chain and Arbitrum.  As a layer-1 smart contract</td>
+<td>  As a layer-1 smart contract,Railgun exists to be a Private transfers and DeFi infrastructure owing its existence to Ethereum, Polygon, Binance Smart Chain, and Arbitrum.</td>
 <td>Setup your non-custodial RAILGUN Wallet, Shield any ERC-20 token into a 0zk address of your choice, Once shielded, tokens, balances, and transactions are encrypted. </td>
-<td>Asset Swap: Yes</td>
+<td>Asset Swap: Yes</td></tr>
+<tr>
+<td>3. DUSK Network</td>
+<td> Dusk is a Layer 1 blockchain protocol capable of powering privacy-preserving smart contracts that satisfy business compliance criteria.</td>
+<td></td>
+<td>Asset Swap: Yes</td></tr
