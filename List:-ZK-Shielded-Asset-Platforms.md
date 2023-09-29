@@ -117,4 +117,6 @@ Hinkal solves both problems by introducing the concept of a private DeFi hub, a 
 ***
 56.**[Calamari](https://calamari.network/)**: Calamari Network is the canary network of Manta Network, and empowers web2 and web3 applications with trustless, private on-chain identity and transaction services. Calamari Network is Manta Network's canary network, which is deployed as a layer 1 network leveraging Substrate to connect to the entire Kusama ecosystem - **Asset Swap**: Yes - [Whitepaper](https://docs.manta.network/) - ![Calamari.png](https://images.app.goo.gl/fKHw9VjRkSLhMrgFA)
 ***
-57.
+57.**[TomoChain](https://tomochain.com/ecosystem/)**: TOMO is a layer 1 public blockchain. Tomochain is a privacy protocol developed on TomoChain and designed to create safe and untraceable transactions -**Asset Swap**: Yes- [Whitepaper](https://tomochain.com/files/technical-whitepaper-1.0.pdf) - ![TomoChain.png](https://images.app.goo.gl/8VS4LKcnMBHjSkAj9)
+***
+58.**[ZeroPool](https://zeropool.network/#what-is)**: ZeroPool is a multi-blockchain privacy engine, providing anonymous account-based transactions for blockchains. ZeroPool is a fully private multi-blokchain solution. Low transaction fees, atomic swaps and common anonymity set. Balances and transaction graphs are hidden and compatible with network identity-hiding technologies - **Asset Swap**: Yes - [Whitepaper](https://zeropool.network/docs/intro)  
