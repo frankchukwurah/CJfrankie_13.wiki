@@ -25,7 +25,9 @@ While security is a pivotal topic in the light of web browsers, it is also at th
 
 Zcash is one of the most groundbreaking, yet simple and secure currencies that protects the user’s privacy; it allows for the purchasing, and sending of money to friends and crypto applications as well. 
 
-I
+### Important Security Considerations For "ZecHub Privacy Tools Section"
+For individuals to get the most out of ZecHub privacy tools, the community should ensure the tool uses robust encryption methods to protect data both in transit and at rest. Most time, we don't pay attention to the terms and privacy side of things; it is also important that we read and understand the tool's privacy policies and terms of service to see whether they truly align with our privacy expectations or not. While also exploring ZecHub's privacy tool section, be sure to select tools that give you control over your data, allowing you to customize privacy settings to your preferences.
+
 ## Brave Browser Integration
 
 Brave browser is paving the way for the web3 ecosystem. How? More than 2 million unstoppable domains can now be leveraged for displaying decentralized websites. With Brave’s robust security feature, people can explore the internet without being tracked. The Brave browser team is deepening the Brave integration beyond .crypto domain to include more top-level domains like .wallet, .ntf, .dao, and much more to explore. 
