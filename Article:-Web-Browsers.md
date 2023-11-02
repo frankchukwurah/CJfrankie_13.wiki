@@ -25,9 +25,10 @@ While security is a pivotal topic in the light of web browsers, it is also at th
 
 Zcash is one of the most groundbreaking, yet simple and secure currencies that protects the user’s privacy; it allows for the purchasing, and sending of money to friends and crypto applications as well. 
 
+I
 ## Brave Browser Integration
 
-Brave browser is paving way for the web3 ecosystem. How? More than 2 million unstoppable domains can now be leveraged for displaying decentralized websites. With Brave’s robust security feature, people can explore the internet without being tracked. The Brave browser team is deepening the Brave integration beyond .crypto domain to include more top level domains like .wallet, .ntf, .dao and much more to explore. 
+Brave browser is paving the way for the web3 ecosystem. How? More than 2 million unstoppable domains can now be leveraged for displaying decentralized websites. With Brave’s robust security feature, people can explore the internet without being tracked. The Brave browser team is deepening the Brave integration beyond .crypto domain to include more top-level domains like .wallet, .ntf, .dao, and much more to explore. 
 
-Momentarily, there is a huge list of  Brave browser integrations and softwares that integrates with Brave browser. They are 
-1inch Wallet, Kasm Workspaces, BitPay, BlockWallet, Brave Search, MetaMask and, much more!
+Momentarily, there is a huge list of  Brave browser integrations and software that integrates with Brave browser. They are 
+1inch Wallet, Kasm Workspaces, BitPay, BlockWallet, Brave Search, MetaMask, and much more!
