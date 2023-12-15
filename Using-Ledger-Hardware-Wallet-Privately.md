@@ -19,9 +19,9 @@ While using ledger, there are some security measures to keep in mind:
 *  To set up the Ledger Live Software, you should visit the official Ledger Life website - https://www.ledger.com/ledger-live/download. Ledger works seamlessly on multiple devices, Windows, Mac, Linux, IOS, and Android OS. 
 *  Having installed Ledger on your preferred device, follow the on-screen prompts:
 
- a) If it's your first time using Ledger, you'll need to set up a new device.
+* If it's your first time using Ledger, you'll need to set up a new device.
 
- b) If you already have an existing hardware wallet, then restore your device using the wallet recovery phrase. Whether you just created your new device or you've just recovered an existing hardware wallet, you can start enjoying the benefits - sending and receiving cryptos is on the go! You can also buy, sell, stake, and access dApps. 
+* If you already have an existing hardware wallet, then restore your device using the wallet recovery phrase. Whether you just created your new device or you've just recovered an existing hardware wallet, you can start enjoying the benefits - sending and receiving cryptos is on the go! You can also buy, sell, stake, and access dApps. 
 
 ### Alternative method using Shapeshift
 
