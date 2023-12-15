@@ -7,7 +7,7 @@ Ledger Live is a cutting-edge software designed and also allows for the set up o
 
 ### The Ledger Live Privacy Concerns 
 
-While using ledger, there are some security measures to keep in mind:
+While using Ledger, there are some security measures to keep in mind:
  
 * Universal 2nd Factor authentication: The Ledger Live software provides a medium for users to securely store their private keys; these hardware wallets can also be configured to function as a multi-factor authentication (MFA) device. When MFA is enabled, the chances of people pretending to be you are slim. Your privacy cannot be compromised!
 
