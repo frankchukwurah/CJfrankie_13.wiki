@@ -1,14 +1,14 @@
 # Exploring Zcash Payment Request URIs
 
-In the wide west of blockchain technology, private transactions are entering into a new era of paradigm shift. I feel so incredibly happy to write about one of the most significant features of Zcash wallet known as the “payment request URI.” 
+In the wide west of blockchain technology, private transactions are entering a new era of paradigm shift. I am thrilled to write about one of the most significant features of the Zcash wallet known as the “payment request URI.” 
 
 ## Overview of Dynamic QR Codes
 
-URI stands for Universal Resource Identifier. That being said, they are special QR codes that act as unique sequence characters that identify an abstract or physical resource like resources on a web page, mail address, books etc.“Zcash wallets that recognize this format allow users to swiftly construct transactions by clicking links on webpages or scanning QR codes. Say you have an online coffee shop, your customers can make purchases by scanning these QR codes with their Zcash wallet.”
+URI stands for Universal Resource Identifier. That being said, they are special QR codes that act as unique sequence characters that identify an abstract or physical resource like resources on a web page, mail address, books, etc.“Zcash wallets that recognize this format allow users to swiftly construct transactions by clicking links on web pages or scanning QR codes. Say you have an online coffee shop, your customers can make purchases by scanning these QR codes with their Zcash wallet.”
 
 ## Use Cases of Payment Requests 
 
-_There are several payment request scenarios that exist to facilitate financial transactions, here are some of them:_
+_It is worth mentioning that several payment request scenarios that exist to facilitate financial transactions, here are some of them:_
 
 * Online Shopping Checkout: Payment requests are initiated by customers during online purchases.
 
