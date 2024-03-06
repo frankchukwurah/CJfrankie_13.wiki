@@ -20,7 +20,7 @@ _There are several payment request scenarios that exist to facilitate financial 
 
 * Peer-to-Peer Payments: Individuals can easily send payment requests to family and friends via messaging apps, with payment links embedded in the messages.
 
-**Code Samples**
+## Code Samples
 
 There’s a [Zcash improvement proposal](https://zips.z.cash/zip-0321) that defines what payment URIs are; visit this web page to get a sneak peek of all Zcash amazing features there is - Having done that, navigate to  [ZIP 321: Payment Request URIs](https://zips.z.cash/zip-0321). Ultimately, anyone looking to create their own QR codes can use this [sample code ](https://zips.z.cash/zip-0321#uri-syntax)as a guide to building their own. 
 
@@ -28,9 +28,10 @@ There’s a [Zcash improvement proposal](https://zips.z.cash/zip-0321) that defi
 Below is a step-by-step guide to creating a unique QR code; this method is exclusively for YWallet users:
 
 Firstly, open your YWallet then hit the QR code button.
-
+![step-1](https://drive.google.com/file/d/1QKQnq2psLVsXqKofYNv_CBHiZcdnqfIe/view?usp=sharing)
 
 Check the following address types, fill in your desired amount, and enter your memo preferences.
+![step-2](https://drive.google.com/file/d/16Jr8vsLJCTDbLkXshcg_u-5ukYRJ_OtE/view?usp=sharing)
 
-
-Finally, click the QR code, then hit save - boom! You can now share your QR code to friends or social media communities to initiate transactions.
+Finally, click the QR code, then hit save - boom! You can now share your QR code with friends or social media communities to initiate transactions.
+![step-3](https://drive.google.com/file/d/1RK4rpJfovkCTTD7diatWChPdTEsoIXkw/view?usp=sharing)
