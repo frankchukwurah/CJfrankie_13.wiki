@@ -1,4 +1,4 @@
-# The Need for Privacy in Blockchain ransactions: Zcash Pioneering Role in Enhancing Blockchain Privacy
+
 
 **TL;DR:**
 This article talks about the revolutionary impact of privacy in blockchain transactions and how Zcash is pioneering and pushing forward the boundaries of private transactions. It also features discussions centered around zk-SNARKs, a novel technology that Zcash uses to make private transactions. This piece also sighted some key implications of transparent and shielded blockchain transactions - the potential of Zcash Shiedes Assets (ZSA), and how this centric coin has open-sourced its technology to a wider landscape. Enjoy your reading!
