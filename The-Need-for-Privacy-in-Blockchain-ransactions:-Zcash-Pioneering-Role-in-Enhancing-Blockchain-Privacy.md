@@ -2,7 +2,7 @@
 
 # **TL;DR:**
 This article talks about the revolutionary impact of privacy in blockchain transactions and how Zcash is pioneering and pushing forward the boundaries of private transactions. It also features discussions centered around zk-SNARKs, a novel technology that Zcash uses to make private transactions. This piece also sighted some key implications of transparent and shielded blockchain transactions - the potential of Zcash Shiedes Assets (ZSA), and how this centric coin has open-sourced its technology to a wider landscape. Enjoy your reading!
-
+![Zcash role in privacy enhancement ](https://drive.google.com/file/d/14p9_epBc8O5l31f4nAXv5Z5lO68EUlUA/view?usp=drive_link)
 
 ## INTRODUCTION 
 
@@ -14,7 +14,7 @@ People from all walks of life believe that cryptocurrency will change the financ
 
 * What obstacles and remedies exist when it comes to upholding privacy and confidentiality in blockchain transactions, especially in public blockchains where transaction information is both visible and immutable?***
 
-* Will cryptocurrencies be a risky investment due to it’s volatile nature?
+* Will cryptocurrencies be a risky investment due to the  volatile nature?
 
 * One major problem delaying the widespread adoption of crypto-based transactions is because of its irreversible nature which can be problematic if something goes wrong.
 
@@ -23,7 +23,7 @@ People from all walks of life believe that cryptocurrency will change the financ
 * Just so you know, many governments are working tirelessly to capitalize on the technology that powers cryptocurrencies by investing in their own digital currencies - Insanely unbelievable!
 
 ## Transparent vs Shielded Blockchain Transactions 
-
+![Transparent and Shielded Blockchain Transactions](https://drive.google.com/file/d/1GYxuvhIa1S2ZwHKZUd-qPIUVWlqyZoqP/view)
 
 Anytime you make transactions with a transparent blockchain e.g. Ethereum or Solana, you’re revealing an individual’s data such as account balances, wallet address, spending habits, and more! 
 
@@ -31,9 +31,9 @@ On the other hand, a shielded blockchain transaction offers users the flexibilit
 
 ## Limitations of Transparent Blockchain
 
-**Transparency**: At the core of transparent blockchain is transparency itself. By revealing transaction details such as the sender, recipient, amount, and timestamp, it ensures trust among participants in the network. Following that, a transparent blockchain allows anyone to verify transactions without relying on centralized entities - this helps to eliminate the risk of fraud or manipulation within the network.
+* **Transparency**: At the core of transparent blockchain is transparency itself. By revealing transaction details such as the sender, recipient, amount, and timestamp, it ensures trust among participants in the network. Following that, a transparent blockchain allows anyone to verify transactions without relying on centralized entities - this helps to eliminate the risk of fraud or manipulation within the network.
 
-**Privacy Concerns**: While transparency can be very beneficial for trust and accountability reasons, it also raises privacy concerns. In a network, participants might want to hide their financial activities on the blockchain for some private, or competitive reasons.
+* **Privacy Concerns**: While transparency can be very beneficial for trust and accountability reasons, it also raises privacy concerns. In a network, participants might want to hide their financial activities on the blockchain for some private, or competitive reasons.
 
 ## Limitations of Shielded Blockchain
 Reduced Exposure to Fraud and Theft: Shielded blockchain transactions allow for the hiding of sensitive details, and private transactions help to reduce the risk of financial fraud, identifying theft, and targeted attacks. With private transactions, bad actors will have fewer opportunities to exploit the vulnerabilities of financial services.
@@ -55,21 +55,20 @@ Thankfully, Zcash Shielded Assets (ZSA) has marked the dawn of a new era of fina
 Zcash's underlying protocol and codebase are open source. It implies that anyone can contribute to, review, or fork the codes on platforms like GitHub to bootstrap collaboration and innovation within the cryptocurrency community.  The Foundation is also dedicated to pioneering privacy and financial inclusion through Zcash cryptocurrency while ensuring that it remains open to the broader crypto community. 
 
 ## How new privacy projects are leveraging Zcash technology:
+![Projects that are leveraging Zcash technology](https://drive.google.com/file/d/1GYxuvhIa1S2ZwHKZUd-qPIUVWlqyZoqP/view)
 
 Many projects are beginning to see the potential Zcash holds; they’re gradually turning their gaze toward the technology behind it - here are a few privacy projects that are already leveraging Zcash technology:
 
+* **Namada:** Coming in hot at number one is Namada - a new privacy-oriented blockchain that leverages Zcash technology, [Namada](https://namada.net/) works under the same concept as Zcash - zero-knowledge proofs (ZK-proofs), a type of cryptography that verifies transactions without revealing the sender, receiver or the transaction amount. 
+
+* **Nym:** Nym is another trail-blazing privacy project that recently [joined forces with Zcash](https://www.newsbtc.com/analysis/zec/zcash-to-enhance-user-protection-with-privacy-focused-partnership/amp/) to close the gap of data leakage and enhance data confidentiality. Nym seems to leverage the privacy-preserving infrastructure of Zcash to provide end-to-end protection for users.
+
+* **Brave Browser:** Brave Browser is one of the fastest web browsers with over 50 million users worldwide. This browser exists to protect your privacy as you surf the web. [Brave is one of the privacy projects that formed an alliance with Zcash to integrate Zcash protocol into the browser’s built-in crypto wallet](https://brave.com/blog/web3-privacy), this build will enable users to securely store, send, and receive ZEC alongside other cryptocurrencies.
+
+* **Bitcoin:** Bitcoin’s public ledger poses a lot of privacy concerns, anyone with an active internet connection can easily trace the flow of funds within the network which could financially compromise the financial privacy of users; to this effect, [Bitcoin has employed Zcash privacy shields to make Bitcoin transactions more confidential for users,](https://guardian.ng/news/boosting-bitcoin-transactions-with-privacy-shieldszcash-zenith/) reduce the risk of surveillance whilst making transactions more difficult to trace. 
 
 
-**Namada:** Coming in hot at number one is Namada - a new privacy-oriented blockchain that leverages Zcash technology, [Namada](https://namada.net/) works under the same concept as Zcash - zero-knowledge proofs (ZK-proofs), a type of cryptography that verifies transactions without revealing the sender, receiver or the transaction amount. 
-
-**Nym:** Nym is another trail-blazing privacy project that recently [joined forces with Zcash](https://www.newsbtc.com/analysis/zec/zcash-to-enhance-user-protection-with-privacy-focused-partnership/amp/) to close the gap of data leakage and enhance data confidentiality. Nym seems to leverage the privacy-preserving infrastructure of Zcash to provide end-to-end protection for users.
-
-**Brave Browser:** Brave Browser is one of the fastest web browsers with over 50 million users worldwide. This browser exists to protect your privacy as you surf the web. [Brave is one of the privacy projects that formed an alliance with Zcash to integrate Zcash protocol into the browser’s built-in crypto wallet](https://brave.com/blog/web3-privacy), this build will enable users to securely store, send, and receive ZEC alongside other cryptocurrencies.
-
-**Bitcoin:** Bitcoin’s public ledger poses a lot of privacy concerns, anyone with an active internet connection can easily trace the flow of funds within the network which could financially compromise the financial privacy of users; to this effect, [Bitcoin has employed Zcash privacy shields to make Bitcoin transactions more confidential for users,](https://guardian.ng/news/boosting-bitcoin-transactions-with-privacy-shieldszcash-zenith/) reduce the risk of surveillance whilst making transactions more difficult to trace. 
-
-
-**J.P Morgan:** J.P Morgan is one of the leading global financial services, from asset management to investment banking to financial transaction processing, J.P Morgan offers more for the public good! However, the need for financial privacy has become increasingly urgent, so they’re [integrating the Zcash Zero-knowledge Security Layer into their system](https://www.forbes.com/sites/laurashin/2017/05/22/jpmorgan-chase-to-integrate-zcash-technology-to-its-enterprise-blockchain-platform/amp/) - Quorum, to enhance the next generation of financial services.
+* **J.P Morgan:** J.P Morgan is one of the leading global financial services, from asset management to investment banking to financial transaction processing, J.P Morgan offers more for the public good! However, the need for financial privacy has become increasingly urgent, so they’re [integrating the Zcash Zero-knowledge Security Layer into their system](https://www.forbes.com/sites/laurashin/2017/05/22/jpmorgan-chase-to-integrate-zcash-technology-to-its-enterprise-blockchain-platform/amp/) - Quorum, to enhance the next generation of financial services.
 
 ## Conclusion: 
 
