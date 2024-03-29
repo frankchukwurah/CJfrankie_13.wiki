@@ -12,9 +12,9 @@ As great as blockchain technology is, we now look into the future. Since the inc
 
 People from all walks of life believe that cryptocurrency will change the financial galaxy - Not so fast! Since this technology is still in its infancy, many countries face several challenges; individuals need more clarity when it comes to embracing this new technology. Here are a few questions and challenges that are still ravaging this technology:
 
-What obstacles and remedies exist when it comes to upholding privacy and confidentiality in blockchain transactions, especially in public blockchains where transaction information is both visible and immutable?
+***What obstacles and remedies exist when it comes to upholding privacy and confidentiality in blockchain transactions, especially in public blockchains where transaction information is both visible and immutable?***
 
-## Will cryptocurrencies be a risky investment due to it’s volatile nature?
+Will cryptocurrencies be a risky investment due to it’s volatile nature?
 
 One major problem delaying the widespread adoption of crypto-based transactions is because of its irreversible nature which can be problematic if something goes wrong.
 
