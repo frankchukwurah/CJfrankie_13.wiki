@@ -48,7 +48,7 @@ The entire world is shifting its focus to Zcash, the privacy coins zk-SNARKs mec
 
 ## How Zcash has open-sourced its tech to the broader landscape:
 
-In the wild wide of the internet,  [zero-knowledge proofs cryptography ](https://youtu.be/341r3Rdubq0?si=hfKHa_vgVuG_I7m-)protocol is creating a new era of paradigm shift; this has been the crypto’s driving force since it was birthed in the ecosystem, enabling the cryptocurrency  to break boundaries and to offer seamless open-source technology to the broader landscape for beneficial financial services. 
+In the wild wide of the internet,  [zero-knowledge proofs cryptography ](https://youtu.be/341r3Rdubq0?si=hfKHa_vgVuG_I7m-)protocol is creating a new era of paradigm shift; this has been the crypto’s driving force since it was birthed in the ecosystem, enabling the cryptocurrency to break boundaries and to offer seamless open-source technology to the broader landscape for beneficial financial services. 
 
 Thankfully, Zcash Shielded Assets (ZSA) has marked the dawn of a new era of financial freedom where every user will transact on-chain in a privacy-preserving manner. Unlike other blockchains where users would have to perform some series of complex actions to make their transactions private, ZSA offers privacy by design, privacy is user-friendly and accessible - Yes! It has been seamlessly integrated into the Zcash blockchain, the need for going through multiple protocols to anonymize your assets is a far-fetched idea.
 
