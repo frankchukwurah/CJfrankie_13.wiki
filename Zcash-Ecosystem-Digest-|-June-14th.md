@@ -7,6 +7,8 @@
 * [ZexCavator: How to Recover your lost ZEC](https://free2z.cash/zingolabs/zpage/zexcavator-recover-your-lost-zec)
 
 * [Announcing Pili’s Sabbatical](https://forum.zcashcommunity.com/t/announcing-pili-s-sabbatical/51449)
+* [The ZkAv_Club at the closing ceremony of Protocol_berg](https://x.com/zkradioz/status/1933603004730782021)
+* [ Zcash Shielded News | Vol.34](https://x.com/ZecHub/status/1933164928438837450)
 
 
 # Zcash Community Grants:
@@ -20,6 +22,7 @@
 * [Grant Proposal: Research on Algebraic Anomalies in ECDSA Signatures for Zcash Transactions](https://forum.zcashcommunity.com/t/grant-proposal-research-on-algebraic-anomalies-in-ecdsa-signatures-for-zcash-transactions/51389/14)
 
 # Community Projects:
+* [Zcash Nigeria Nsukka Meetup | big and better](https://x.com/Treyx_Im/status/1933263038670315786)
 * [The new Zecfaucet feature is transforming how we onboard users at both in-person and online Zcash events](https://x.com/michae2xl/status/1933595387647922554)
 * [External signer feature for ZEC SDK](https://forum.zcashcommunity.com/t/external-signer-feature-for-zec-sdk/51444)
 
